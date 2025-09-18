@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/task_2.dir/main.cpp.o CMakeFiles/task_2.dir/src/BattleArena.cpp.o CMakeFiles/task_2.dir/src/GameCharacter.cpp.o CMakeFiles/task_2.dir/src/MagicalCaster.cpp.o CMakeFiles/task_2.dir/src/PhysicalFighter.cpp.o CMakeFiles/task_2.dir/src/Plaldin.cpp.o -o task_2 
